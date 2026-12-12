@@ -5,7 +5,7 @@ import type { DigestRow, Night, ReadNight, RunLine, RunStatus } from './types.js
 const STATUSES: readonly RunStatus[] = ['ok', 'retry', 'fail'];
 
 // Returns the line as a RunLine, or null when it is not one (bad line).
-function parseLine(text: string): RunLine | null {
+export function parseLine(text: string): RunLine | null {
   let value: unknown;
   try {
     value = JSON.parse(text);
